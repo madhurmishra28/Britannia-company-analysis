@@ -29,4 +29,3 @@ ROE decomposition to explain *why* profitability changed, not just that it did.
 ## Tools Used
 - Microsoft Excel
 - Screener.in (data source)
-- 
